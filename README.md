@@ -954,3 +954,12 @@ attributed to their respective academic authors.
 No open-source license is granted by this repository.
 
 All applicable rights remain with their respective owners.
+
+All rights reserved for the original student-developed source code and
+documentation.
+
+The student-developed projects may not be presented as another person's
+own work or falsely attributed to someone other than their contributors.
+Reuse or redistribution requires the permission of the relevant rights
+holders, except as otherwise permitted by applicable law or the GitHub
+platform terms.
